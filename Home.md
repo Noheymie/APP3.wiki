@@ -39,11 +39,13 @@ Ensuite on pourra enfin tester notre code sur des sons en direct.
 
 Objectif secondaire : mettre le code sur Github
 
-Système : alim 5V pour le micro, teensy alimentée par l'ordinateur, relier les ground
+Système : alim 5V pour le micro, teensy alimentée par les 5V du port USB, relier les ground
 On utilise la sortie audio du microphone parce qu'on veut analyser le signal complet 
 
 ![teensy](https://user-images.githubusercontent.com/101406580/161220390-3a6cad4d-cf66-40c4-a3e6-fffbd79d7c1c.PNG)
 ![enveloppes and co](https://user-images.githubusercontent.com/101406580/161220945-a0711b2d-5693-4455-b212-cc42385c74eb.PNG)
+
+On avait vu que l'enveloppe fonctionne (détection de tension) mais pas la sortie audio ??
 
 
 
