@@ -34,18 +34,41 @@ C'est comme si teensy ne captait pas l'audio transmis par la carte micro -> ?? o
 
 ## Séance 4 : 
 
-Objectif du jour: réussir la liaison entre les deux cartes, c'est-à-dire envoyer le signal audio capté par le microphone à la carte teensy pour analyse.
+_Objectif du jour:_ réussir la liaison entre les deux cartes, c'est-à-dire envoyer le signal audio capté par le microphone à la carte teensy pour analyse.
 Ensuite on pourra enfin tester notre code sur des sons en direct.
 
-Objectif secondaire : mettre le code sur Github
+_Objectif secondaire :_ mettre le code sur Github
 
-Système : alim 5V pour le micro, teensy alimentée par les 5V du port USB, relier les ground
+Montage : alim 5V pour le micro, teensy alimentée par les 5V du port USB, relier les ground
 On utilise la sortie audio du microphone parce qu'on veut analyser le signal complet 
 
-![teensy](https://user-images.githubusercontent.com/101406580/161220390-3a6cad4d-cf66-40c4-a3e6-fffbd79d7c1c.PNG)
 ![enveloppes and co](https://user-images.githubusercontent.com/101406580/161220945-a0711b2d-5693-4455-b212-cc42385c74eb.PNG)
 
 On avait vu que l'enveloppe fonctionne (détection de tension) mais pas la sortie audio ??
 
+On utilise le pin A2 de la teensy recommandé pour les input audio
 
+Idée: filtrer les 50Hz avec montage de résistances et capacités.
+Prof: il faut une **ground** à la teensy aussi, on la relie à celle du micro
 
+tests notefreq: 
+* plus de 50Hz qui traîne !!!
+* quand on fait avec la voix on a des résultats mais une certaine latence ? pas toujours de réaction + pas de réaction à fréq générée par l'accordeur téléphone (alors qu'on le laisse longtemps) 
+* on diminue l'audio memory à 30
+
+tests FFT : 
+* capte le téléphone : on lui passe un B4 (Si4 ~ 494 Hz), on a une FFT avec pic aux bins 12 (516Hz) et 24 (1kHz) -> le 12 correspond bien mais pas le 24
+
+Comment préciser les valeurs ? Comment stabiliser les résultats (en avoir pour toutes les fréquences) pour FFT et notefreq ?
+
+tests sur l'amplitude détectée pour observer les limites (utiliser le peak meter) : en collant le téléphone au micro l'amplitude sature et il capte toutes les fréquences 
+-> test de notefreq en collant : toujours rien
+
+![freq](https://user-images.githubusercontent.com/101406580/161231660-f4fcc07b-cd8a-4141-b2f3-b1f2852ae80f.PNG)
+
+🥇  notefreq fonctionne ! On avait oublié le Serial.begin(9600)
+On obtient la fréquence générée avec une très bonne précision !!
+
+Settings : AudioMemory à 30, Serial.begin à 9600 , notefreq.begin(.15)
+
+_Nouvel objectif_ : Tester la sensibilité du capteur (code de guitare c'est un son rapide, et y'a encore une petite latence avec notre capteur)
