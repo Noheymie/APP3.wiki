@@ -30,4 +30,20 @@ On va mettre de la résistance en R17 pour diminuer la sensibilité
 -> continue de capter 50Hz (bruit du réseau électrique/machines ...)
 idem avec FFT, concentration vers premiers bins (50Hz)
 
-C'est comme si teensy ne captait pas l'audio transmis par la carte micro -> why ?? on lui envoie 2.5V il devrait le capter
+C'est comme si teensy ne captait pas l'audio transmis par la carte micro -> ?? on lui envoie 2.5V il devrait le capter
+
+## Séance 4 : 
+
+Objectif du jour: réussir la liaison entre les deux cartes, c'est-à-dire envoyer le signal audio capté par le microphone à la carte teensy pour analyse.
+Ensuite on pourra enfin tester notre code sur des sons en direct.
+
+Objectif secondaire : mettre le code sur Github
+
+Système : alim 5V pour le micro, teensy alimentée par l'ordinateur, relier les ground
+On utilise la sortie audio du microphone parce qu'on veut analyser le signal complet 
+
+![teensy](https://user-images.githubusercontent.com/101406580/161220390-3a6cad4d-cf66-40c4-a3e6-fffbd79d7c1c.PNG)
+![enveloppes and co](https://user-images.githubusercontent.com/101406580/161220945-a0711b2d-5693-4455-b212-cc42385c74eb.PNG)
+
+
+
