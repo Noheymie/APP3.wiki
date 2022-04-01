@@ -71,4 +71,10 @@ On obtient la fréquence générée avec une très bonne précision !!
 
 Settings : AudioMemory à 30, Serial.begin à 9600 , notefreq.begin(.15)
 
-_Nouvel objectif_ : Tester la sensibilité du capteur (code de guitare c'est un son rapide, et y'a encore une petite latence avec notre capteur)
+_Nouvel objectif 1_ : Coder la partie comparative pour annoncer si la corde est trop serrée (fréq trop haute) ou pas assez (fréq trop basse) -> déterminer un intervalle de précision cohérent avec le projet
+
+_Nouvel objectif 2_ : Tester la sensibilité du capteur (code de guitare c'est un son rapide, et y'a encore une petite latence avec notre capteur), idéalement tester avec une vraie guitare (ou ukulele)
+
+Intervalle de précision posé à 0.5 au vu des observations précédentes. 
+Test : ça fonctionne, petit bug au premier changement de note mais fonctionne très bien ensuite, détecte note trop basse, trop haute, ou juste.
+
