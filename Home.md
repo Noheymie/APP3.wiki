@@ -78,3 +78,6 @@ _Nouvel objectif 2_ : Tester la sensibilité du capteur (code de guitare c'est u
 Intervalle de précision posé à 0.5 au vu des observations précédentes. 
 Test : ça fonctionne, petit bug au premier changement de note mais fonctionne très bien ensuite, détecte note trop basse, trop haute, ou juste.
 
+## Séance 5 : 
+
+Idée de programme pour reconnaître la corde jouée par proximité. 
