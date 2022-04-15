@@ -94,3 +94,7 @@ Premiers tests de jauge avec la gamme de 4 : on crée une ligne avec des tirets,
 ![fréq guitare](https://user-images.githubusercontent.com/101406580/163553447-a9a4803b-89c1-40a1-b6db-45c12c0d057b.PNG)
 
 Guitare empruntée au BDA, test time.
+Son pas assez long pour acquisition du capteur, ok pour le La à 110Hz mais autres cordes non
+-> régler tps acquisition ? sensibilité ?
+
+Affinage de l'affichage de la jauge, donner le nom des notes, recherches sur la suppression de la sortie pendant l'acquisition (avoir une seule ligne qui s'actualise plutôt que plein de lignes qui s'enchaînent).
