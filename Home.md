@@ -81,10 +81,12 @@ Test : ça fonctionne, petit bug au premier changement de note mais fonctionne t
 ## Séance 5 : 
 
 Idée de programme pour reconnaître la corde jouée par proximité. 
-Fonctionne avec A3 (440Hz) -> détecte que c'est cette fréquence et que c'est juste.
+Fonctionne avec A4 (440Hz) -> détecte que c'est cette fréquence et que c'est juste.
 
 Pb: le code "crash" au bout de quelques valeurs -> peut-être surchargé, repart après 2sec, et varie bien quand on varie la fréquence
 
-Pb2 : la note de référence (note "visée") ne change pas alors qu'on se rapproche d'une autre -> résolu ! c'était un pb de type pas conformes, ça restait à i=0 donc A3. 
+Pb2 : la note de référence (note "visée") ne change pas alors qu'on se rapproche d'une autre -> résolu ! c'était un pb de type pas conformes, ça restait à i=0 donc A4. 
 
-Idée : créer une petite jauge qui place les jalons (notes exactes d'une guitare) et la note jouée, et peut-être si le temps faire la même mais centraliser la jauge sur la note de référence (demande la création de 6 jauges différentes en soit)
+Idée : créer une petite jauge qui place les jalons (notes exactes d'une guitare) et la note jouée, et peut-être si le temps faire la même mais centraliser la jauge sur la note de référence (demande la création de 6 jauges différentes en soit).
+
+Premiers tests de jauge avec la gamme de 4 : on crée une ligne avec des tirets, on place les jalons et on met une étoile qui va situer la fréquence de la note jouée. 
