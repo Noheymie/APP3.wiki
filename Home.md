@@ -89,4 +89,8 @@ Pb2 : la note de référence (note "visée") ne change pas alors qu'on se rappro
 
 Idée : créer une petite jauge qui place les jalons (notes exactes d'une guitare) et la note jouée, et peut-être si le temps faire la même mais centraliser la jauge sur la note de référence (demande la création de 6 jauges différentes en soit).
 
-Premiers tests de jauge avec la gamme de 4 : on crée une ligne avec des tirets, on place les jalons et on met une étoile qui va situer la fréquence de la note jouée. 
+Premiers tests de jauge avec la gamme de 4 : on crée une ligne avec des tirets, on place les jalons et on met une étoile qui va situer la fréquence de la note jouée. -> ça fonctionne
+
+![fréq guitare](https://user-images.githubusercontent.com/101406580/163553447-a9a4803b-89c1-40a1-b6db-45c12c0d057b.PNG)
+
+Guitare empruntée au BDA, test time.
