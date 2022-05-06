@@ -98,3 +98,13 @@ Son pas assez long pour acquisition du capteur, ok pour le La à 110Hz mais autr
 -> régler tps acquisition ? sensibilité ?
 
 Affinage de l'affichage de la jauge, donner le nom des notes, recherches sur la suppression de la sortie pendant l'acquisition (avoir une seule ligne qui s'actualise plutôt que plein de lignes qui s'enchaînent).
+
+## Séance 6 : 
+
+Comment régler l'accordeur ? Pb de sensibilité (on peut toujours rajouter une R mais c'est dernière solution) ou temps d'acquisition ?
+
+Test: AudioMemory(40) -> théorie : plus il y a de mémoire, moins le système est réactif, MAIS si on a pas un échantillon assez conséquent on pourra pas évaluer la fondamentale.
+Il faut trouver le compromis entre réactivité et efficacité.
+
+Si on génère un son très rapidement (<1s) il réagit quand même -> problème avec le son même de la guitare, puissance ?
+Corde de guitare produit un son qui "tombe" (s'atténue dans le temps) -> capteur perdu ?
