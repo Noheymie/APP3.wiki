@@ -107,4 +107,10 @@ Test: AudioMemory(40) -> théorie : plus il y a de mémoire, moins le système e
 Il faut trouver le compromis entre réactivité et efficacité.
 
 Si on génère un son très rapidement (<1s) il réagit quand même -> problème avec le son même de la guitare, puissance ?
-Corde de guitare produit un son qui "tombe" (s'atténue dans le temps) -> capteur perdu ?
+Corde de guitare produit un son qui "tombe" (s'atténue dans le temps) -> distorsions
+
+Analyse de la sortie du micro avec analogRead (retourne valeur entre 0 et 1023 qui correspond à tension entre 0 et 5V): saturation au delà de 5V -> au-dessus de ce que peux traiter Teensy + offset à 3,8 .
+=> Mettre l'Offset à 2,5V déjà (la sparkfun audio est censée recracher du 0-5V mais avec un offset à 3,8 ça fait plus du 1-6V)
+Idée : diminuer l'alim (l'offset est censé être à 1/2 de l'alim), et au-dessus de 3,5V c'est toujours censé fonctionner.
+
+Alim descendue à 3,3V et on a notre offset à 2,5V 
