@@ -35,3 +35,9 @@ Nous savons que la carte Teensy peut capter des signaux entre 0 et 5V, et c'est 
 Nous avons déterminé les fréquences de référence d'une guitare bien accordée, et nous avons codé un algorithme qui détecte d'abord quelle est la fréquence de référence la plus proche de celle jouée par l'utilisateur (on détecte donc la corde qui doit être accordée), puis qui effectue la comparaison des fréquences et affiche les instructions à suivre.
 
 (insérer fréquences de réf d'une guitare et affichage correspondant sur le moniteur)
+
+Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel.
+
+(insérer screen affichage jauge)
+
+L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
