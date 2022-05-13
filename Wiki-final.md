@@ -21,11 +21,10 @@ _Diagramme des cas d'utilisation du projet_
 
 ## 2 - Matériel et choix
 
-Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfun Sound Detector. Nous avons également utilisé une alimentation symétrique pour faire fontionner ce micro, et la carte Teensy était directement alimentée par l'ordinateur auquel elle était branchée. Nous avons utilisé une breadboard pour conn
-![Diagrammes-Diag exigences drawio](https://user-images.githubusercontent.com/101406580/168254696-b77df932-4fc3-4978-bca5-a00934ce96e2.png)
-ecter les masses des différents composants et de l'alimentation. 
+Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfun Sound Detector. Nous avons également utilisé une alimentation symétrique pour faire fontionner ce micro, et la carte Teensy était directement alimentée par l'ordinateur auquel elle était branchée. Nous avons utilisé une breadboard pour connecter les masses des différents composants et de l'alimentation. 
 
-(insérer diagramme de blocs ?)
+![Diagrammes-Diag blocs drawio](https://user-images.githubusercontent.com/101406580/168255351-457fc1c1-e470-4078-9e5a-ba57bfe2f5ff.png)
+_Diagramme de blocs_
 
 Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur Arduino.
 
@@ -48,7 +47,9 @@ _Mesure avec alimentation 3,2V pour une fréquence de 440Hz_
 
 Nous avons déterminé les fréquences de référence d'une guitare bien accordée, et nous avons codé un algorithme qui détecte d'abord quelle est la fréquence de référence la plus proche de celle jouée par l'utilisateur (on détecte donc la corde qui doit être accordée), puis qui effectue la comparaison des fréquences et affiche les instructions à suivre.
 
-(insérer fréquences de réf d'une guitare et affichage correspondant sur le moniteur)
+![fréq guitare](https://user-images.githubusercontent.com/101406580/168255516-9a093785-e421-411b-894e-7a5c7c3f8716.PNG)
+
+(insérer affichage correspondant au texte au dessus sur le moniteur)
 
 Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel.
 
