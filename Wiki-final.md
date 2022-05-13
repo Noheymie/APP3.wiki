@@ -23,11 +23,11 @@ _Diagramme des cas d'utilisation du projet_
 
 Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfun Sound Detector. Nous avons également utilisé une alimentation symétrique pour faire fonctionner ce micro, et la carte Teensy était directement alimentée par l'ordinateur auquel elle était branchée. Nous avons utilisé une breadboard pour connecter les masses des différents composants et de l'alimentation. 
 
-![teensy](https://user-images.githubusercontent.com/101406580/168259959-e7a5e03c-4065-4ce4-8410-84dd232d7722.PNG)
+![TEENSY_32_H_01](https://user-images.githubusercontent.com/101406580/168260201-b5ed1e53-6959-4545-966c-ac5c9b57133a.png)
 _Carte Teensy_
 
 ![sparkfun](https://user-images.githubusercontent.com/101406580/168260010-ce282065-4f39-4640-982a-1f7399d6b5cd.jpg)
-_Microphone Sparkfun SOund Detector_
+_Microphone Sparkfun Sound Detector_
 
 ![Diagrammes-Diag blocs drawio](https://user-images.githubusercontent.com/101406580/168255351-457fc1c1-e470-4078-9e5a-ba57bfe2f5ff.png)
 _Diagramme de blocs_
