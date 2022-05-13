@@ -26,7 +26,10 @@ Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfu
 ![Diagrammes-Diag blocs drawio](https://user-images.githubusercontent.com/101406580/168255351-457fc1c1-e470-4078-9e5a-ba57bfe2f5ff.png)
 _Diagramme de blocs_
 
-Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur Arduino.
+Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur Arduino. 
+
+_Choix de la méthode :_
+Nous pensions d'abord passer une transformée de Fourier pour détecter la fréquence fondamentale du son joué, cependant grâce au logiciel cité précédemment nous avons découvert une fonction qui nous permettait directement d'obtenir cette fréquence, avec la probabilité associée. 
 
 _Caractérisation du signal :_
 Nous savons que la carte Teensy peut capter des signaux entre 0 et 5V, et c'est le type de signaux que le microphone renvoie de sa sortie Audio. Cependant après affichage de cette sortie analogique, nous avons remarqué qu'elle n'était pas centrée et qu'il y avait saturation à 5V pour quelques pics, donc perte d'information. Pour pouvoir régler l'offset à 2,5V et minimiser ces pertes, nous avons diminué l'alimentation du microphone de 5 à 3,2V. Avec ce changement, le composant pouvait toujours fonctionner et notre sortie était mieux réglée. 
