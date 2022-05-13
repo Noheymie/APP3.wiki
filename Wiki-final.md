@@ -12,11 +12,16 @@
 
 Dans le cadre du module de Projet d'application électronique, nous avions pour sujet le développement d'un accordeur de guitare. Ce dernier doit être capable de détecter la fréquence fondamentale d'un son joué, puis de la comparer à une fréquence de référence et indiquer à l'utilisateur si le son est inférieur ou supérieur à celui voulu. On peut alors afficher des instructions précises pour guider l'accordage, telles que "Resserrez la vis", "Desserrez la vis", ou "Corde bien accordée !".
 
-(insérer les diagrammes d'exigences et des cas d'utilisation)
+![Diagrammes-Diag exigences drawio](https://user-images.githubusercontent.com/101406580/168254762-163f94ad-e2cb-4a3e-ae43-454169462337.png)
+_Diagramme d'exigences du projet_
+![Diagrammes-Diag cas d'utilisation drawio](https://user-images.githubusercontent.com/101406580/168254634-64dee5fb-911c-4e7d-9a30-1dfc5891aeeb.png)
+_Diagramme des cas d'utilisation du projet_
 
 ## 2 - Matériel et choix
 
-Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfun Sound Detector. Nous avons également utilisé une alimentation symétrique pour faire fontionner ce micro, et la carte Teensy était directement alimentée par l'ordinateur auquel elle était branchée. Nous avons utilisé une breadboard pour connecter les masses des différents composants et de l'alimentation. 
+Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfun Sound Detector. Nous avons également utilisé une alimentation symétrique pour faire fontionner ce micro, et la carte Teensy était directement alimentée par l'ordinateur auquel elle était branchée. Nous avons utilisé une breadboard pour conn
+![Diagrammes-Diag exigences drawio](https://user-images.githubusercontent.com/101406580/168254696-b77df932-4fc3-4978-bca5-a00934ce96e2.png)
+ecter les masses des différents composants et de l'alimentation. 
 
 (insérer diagramme de blocs ?)
 
