@@ -114,3 +114,7 @@ Analyse de la sortie du micro avec analogRead (retourne valeur entre 0 et 1023 q
 Idée : diminuer l'alim (l'offset est censé être à 1/2 de l'alim), et au-dessus de 3,5V c'est toujours censé fonctionner.
 
 Alim descendue à 3,3V et on a notre offset à 2,5V 
+
+## Séance 7 : 
+
+Toutes les cordes sont captées !!! 💯 💯 💯 
