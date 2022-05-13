@@ -12,8 +12,10 @@
 
 Dans le cadre du module de Projet d'application électronique, nous avions pour sujet le développement d'un accordeur de guitare. Ce dernier doit être capable de détecter la fréquence fondamentale d'un son joué, puis de la comparer à une fréquence de référence et indiquer à l'utilisateur si le son est inférieur ou supérieur à celui voulu. On peut alors afficher des instructions précises pour guider l'accordage, telles que "Resserrez la vis", "Desserrez la vis", ou "Corde bien accordée !".
 
+
 ![Diagrammes-Diag exigences drawio](https://user-images.githubusercontent.com/101406580/168254762-163f94ad-e2cb-4a3e-ae43-454169462337.png)
 _Diagramme d'exigences du projet_
+
 ![Diagrammes-Diag cas d'utilisation drawio](https://user-images.githubusercontent.com/101406580/168254634-64dee5fb-911c-4e7d-9a30-1dfc5891aeeb.png)
 _Diagramme des cas d'utilisation du projet_
 
