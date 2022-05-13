@@ -29,7 +29,8 @@ Nous savons que la carte Teensy peut capter des signaux entre 0 et 5V, et c'est 
 
 ## 3 - Branchements
 
-(insérer schéma des branchements final)
+![schema_app3](https://user-images.githubusercontent.com/77839995/168247618-8e510378-8eca-4e71-84f5-f5f3ffca494a.png)
+
 
 ## 4 - Tests et résultats
 
