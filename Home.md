@@ -113,8 +113,11 @@ Analyse de la sortie du micro avec analogRead (retourne valeur entre 0 et 1023 q
 => Mettre l'Offset à 2,5V déjà (la sparkfun audio est censée recracher du 0-5V mais avec un offset à 3,8 ça fait plus du 1-6V)
 Idée : diminuer l'alim (l'offset est censé être à 1/2 de l'alim), et au-dessus de 3,5V c'est toujours censé fonctionner.
 
-Alim descendue à 3,3V et on a notre offset à 2,5V 
+Alim descendue à 3,3V et on a notre offset à 2,5V.
 
 ## Séance 7 : 
 
+Alim à 3,2
 Toutes les cordes sont captées !!! 💯 💯 💯 
+Pb d'affichage avec la jauge (étoile sur fréq inférieure à la note alors qu'on est au dessus)
+Reprendre l'affichage d'origine ? (note jouée / note voulue / resserrer ou déserrer ou accordé)
