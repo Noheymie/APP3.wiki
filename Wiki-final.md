@@ -6,6 +6,7 @@
 2. Matériel et choix
 3. Branchements 
 4. Tests et résultats
+5. Bibliographie
 
 ## 1 - Contexte
 
@@ -41,3 +42,7 @@ Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrai
 (insérer screen affichage jauge)
 
 L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
+
+(insérer screens de résultat pour chaque cordes)
+
+## 5 - Bibliographie
