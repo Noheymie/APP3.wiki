@@ -29,7 +29,7 @@ _Carte Teensy_
 ![sparkfun](https://user-images.githubusercontent.com/101406580/168260010-ce282065-4f39-4640-982a-1f7399d6b5cd.jpg)
 _Microphone Sparkfun Sound Detector_
 
-![Diagrammes-Diag blocs drawio](https://user-images.githubusercontent.com/101406580/168255351-457fc1c1-e470-4078-9e5a-ba57bfe2f5ff.png)
+![Diagrammes-Diag blocs drawio (1)](https://user-images.githubusercontent.com/101406580/168261650-b6517986-8e1c-431b-af6f-36b06cd01b6e.png)
 _Diagramme de blocs_
 
 Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur Arduino. 
