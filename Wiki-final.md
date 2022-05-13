@@ -25,7 +25,12 @@ Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes le
 _Caractérisation du signal :_
 Nous savons que la carte Teensy peut capter des signaux entre 0 et 5V, et c'est le type de signaux que le microphone renvoie de sa sortie Audio. Cependant après affichage de cette sortie analogique, nous avons remarqué qu'elle n'était pas centrée et qu'il y avait saturation à 5V pour quelques pics, donc perte d'information. Pour pouvoir régler l'offset à 2,5V et minimiser ces pertes, nous avons diminué l'alimentation du microphone de 5 à 3,2V. Avec ce changement, le composant pouvait toujours fonctionner et notre sortie était mieux réglée. 
 
-(insérer screen à 5V et 3,2V)
+![mesure_5V_440Hz](https://user-images.githubusercontent.com/77839995/168253210-d6df7ef0-d397-4f60-b5eb-d4368cc8b18d.png)
+_Mesure avec alimentation 5V pour une fréquence de 440Hz_
+
+![mesure_3 2V_440Hz](https://user-images.githubusercontent.com/77839995/168253315-8ed47f41-8868-4f62-909c-fa624d011cdc.png)
+_Mesure avec alimentation 3,2V pour une fréquence de 440Hz_
+
 
 ## 3 - Branchements
 
