@@ -58,11 +58,7 @@ Nous avons déterminé les fréquences de référence d'une guitare bien accord�
 
 ![fréq guitare](https://user-images.githubusercontent.com/101406580/168255516-9a093785-e421-411b-894e-7a5c7c3f8716.PNG)
 
-(insérer affichage correspondant au texte au dessus sur le moniteur)
-
 Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel.
-
-(insérer screen affichage jauge)
 
 L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
 
