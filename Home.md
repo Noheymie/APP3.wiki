@@ -121,3 +121,5 @@ Alim à 3,2
 Toutes les cordes sont captées !!! 💯 💯 💯 
 Pb d'affichage avec la jauge (étoile sur fréq inférieure à la note alors qu'on est au dessus)
 Reprendre l'affichage d'origine ? (note jouée / note voulue / resserrer ou déserrer ou accordé)
+
+Début de rédaction du wiki propre, screens, bibliographie, schéma branchements...
