@@ -61,7 +61,13 @@ Nous avons déterminé les fréquences de référence d'une guitare bien accord�
 
 Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel.
 
-(insérer screens des jauges)
+![G_A2](https://user-images.githubusercontent.com/77839995/169847718-8c8d17ae-b9ae-4665-9d92-b17986265b24.png)
+![G_E2](https://user-images.githubusercontent.com/77839995/169847744-75e495b6-bbe1-46f8-bdb3-792a80bef0aa.png)
+![G_B3](https://user-images.githubusercontent.com/77839995/169847762-d505564e-aad1-42d6-9e99-479781ed8bea.png)
+![G_D3](https://user-images.githubusercontent.com/77839995/169847778-9316818c-1302-43a5-a0f9-58cc557e2d99.png)
+![G_E4](https://user-images.githubusercontent.com/77839995/169847798-b32ff656-91fe-4e5d-8d15-dcb0b7a9328e.png)
+![G_G3](https://user-images.githubusercontent.com/77839995/169847825-d334f041-f390-4de2-817c-550dc284afb8.png)
+
 
 L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
 
