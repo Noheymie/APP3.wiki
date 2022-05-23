@@ -63,9 +63,10 @@ Nous avons déterminé les fréquences de référence d'une guitare bien accord�
 
 Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel. Le symbole '*' indique la position sur l'axe de la note détectée. L'axe sous cette étoile indique la position des notes de références : 
 
-![Jauge](https://user-images.githubusercontent.com/101406580/169852590-2e6b1538-ebfa-40d1-921e-44e7b61dd59b.jpg)
 
-On remarque que ce type d'affichage (sur le moniteur série Arduino) reste peu précis dans certaines situations car on peut observer un petit décalage entre la fréquence calculée et les notes de références. En effet, lors de nos calculs pour déterminer la positions des notes sur l'axe, nous avons du faire des approximations dû au fait que l'on ne peut afficher qu'un nombre limité de tiret sur une largeur d'écran. Le schéma ci-dessous montre la démarche que nous avons eu pour créer notre axe d'affichage : 
+
+Le schéma ci-dessous montre la démarche que nous avons eu pour créer notre axe d'affichage : 
+![Jauge](https://user-images.githubusercontent.com/101406580/169852590-2e6b1538-ebfa-40d1-921e-44e7b61dd59b.jpg)
 _Calculs afin de réaliser la jauge de la guitare_
 
 ![G_E2](https://user-images.githubusercontent.com/77839995/169847744-75e495b6-bbe1-46f8-bdb3-792a80bef0aa.png)
@@ -76,6 +77,8 @@ _Calculs afin de réaliser la jauge de la guitare_
 ![G_E4](https://user-images.githubusercontent.com/77839995/169847798-b32ff656-91fe-4e5d-8d15-dcb0b7a9328e.png)
 
 _Résultats pour chaque cordes_
+
+On remarque que ce type d'affichage (sur le moniteur série Arduino) reste peu précis dans certaines situations car on peut observer un petit décalage entre la fréquence calculée et les notes de références. En effet, lors de nos calculs pour déterminer la positions des notes sur l'axe, nous avons du faire des approximations dû au fait que l'on ne peut afficher qu'un nombre limité de tiret sur une largeur d'écran.
 
 L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
 
