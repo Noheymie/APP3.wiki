@@ -33,10 +33,14 @@ _Carte Teensy_
 Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur l'IDE Arduino. 
 
 ![design 2](https://user-images.githubusercontent.com/101406580/169856941-10268582-e57a-4744-902b-8d09f5627435.JPG)
-`// GUItool: begin automatically generated code      `
-`AudioInputAnalog         adc1;           //xy=426,261 //A2       `
-`AudioAnalyzeNoteFrequency notefreq1;      //xy=686,82       `
-`AudioConnection          patchCord1(adc1, notefreq1);      `
+`// GUItool: begin automatically generated code`
+
+`AudioInputAnalog         adc1;           //xy=426,261 //A2`
+
+`AudioAnalyzeNoteFrequency notefreq1;      //xy=686,82`
+
+`AudioConnection          patchCord1(adc1, notefreq1);`
+
 `// GUItool: end automatically generated code`
 
 ![sparkfun](https://user-images.githubusercontent.com/101406580/168260010-ce282065-4f39-4640-982a-1f7399d6b5cd.jpg)
