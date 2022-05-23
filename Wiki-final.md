@@ -77,6 +77,7 @@ L'ensemble des tests a été réalisé en deux temps : d'abord avec un générat
 
 Le bruit ambiant peut jouer sur la précision de l'accordeur, ainsi que la puissance même du son et les distorsions liées à l'action humaine de pincer la corde. Nous pensons donc qu'un accordeur à pince, qui s'accroche au manche de la guitare et évalue les fréquences grâce aux vibrations, est un appareil plus précis que le nôtre. 
 Pour ce qui est de la sensibilité de notre accordeur, il était possible d'augmenter celle du microphone en retirant une résistance et en en ajoutant une autre: nous n'avons pas ressenti la nécessité d'effectuer un tel travail à l'échelle de notre projet, mais c'est une piste d'amélioration possible. 
+Enfin il serait intéressant de tester notre accordeur avec un autre instrument. Cela nécessiterait de changer la quantité et les valeurs des fréquences de référence: on pourrait imaginer un système qui propose différents instruments et selon le choix sélectionne les fréquences adaptées.
 
 ## 6 - Bibliographie
 
