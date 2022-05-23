@@ -65,6 +65,7 @@ Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrai
 
 ![Jauge](https://user-images.githubusercontent.com/101406580/169852590-2e6b1538-ebfa-40d1-921e-44e7b61dd59b.jpg)
 
+On remarque que ce type d'affichage (sur le moniteur série Arduino) reste peu précis dans certaines situations car on peut observer un petit décalage entre la fréquence calculée et les notes de références. En effet, lors de nos calculs pour déterminer la positions des notes sur l'axe, nous avons du faire des approximations dû au fait que l'on ne peut afficher qu'un nombre limité de tiret sur une largeur d'écran. Le schéma ci-dessous montre la démarche que nous avons eu pour créer notre axe d'affichage : 
 _Calculs afin de réaliser la jauge de la guitare_
 
 ![G_E2](https://user-images.githubusercontent.com/77839995/169847744-75e495b6-bbe1-46f8-bdb3-792a80bef0aa.png)
