@@ -65,3 +65,24 @@ L'ensemble des tests a été réalisé en deux temps : d'abord avec un générat
 (insérer screens de résultat pour chaque cordes)
 
 ## 5 - Bibliographie
+
+Explorer fonctionnalités du Teensy, convertir diagrammes en code Arduino: [www.pjrc.com](https://www.pjrc.com/teensy/gui/)
+
+Générateur de fréquences:
+
+Création de diagrammes: [diagrams.net](https://app.diagrams.net/)
+
+Schéma branchements
+https://fritzing.org/
+
+Guide de fonctionnement du microphone
+https://learn.sparkfun.com/tutorials/sound-detector-hookup-guide?_ga=2.4184944.1756638361.1652431666-5523271.1648198335
+
+Documentation Teensy
+https://www.pjrc.com/store/teensy32.html
+
+Algorithme YIN
+http://recherche.ircam.fr/equipes/pcm/cheveign/pss/2002_JASA_YIN.pdf
+
+Fréquences des cordes de guitare
+https://fr.wikipedia.org/wiki/Accordage
