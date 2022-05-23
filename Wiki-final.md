@@ -50,8 +50,7 @@ _Mesure avec alimentation 3,2V pour une fréquence de 440Hz_
 
 ## 3 - Branchements
 
-![schema_app3](https://user-images.githubusercontent.com/77839995/168247618-8e510378-8eca-4e71-84f5-f5f3ffca494a.png)
-
+![schema_app3_updated](https://user-images.githubusercontent.com/77839995/169848984-3f964d5e-8cdd-42d7-bf3a-5af933f6209d.png)
 
 ## 4 - Tests et résultats
 
