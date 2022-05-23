@@ -119,7 +119,12 @@ Alim descendue à 3,3V et on a notre offset à 2,5V.
 
 Alim à 3,2
 Toutes les cordes sont captées !!! 💯 💯 💯 
-Pb d'affichage avec la jauge (étoile sur fréq inférieure à la note alors qu'on est au dessus)
-Reprendre l'affichage d'origine ? (note jouée / note voulue / resserrer ou déserrer ou accordé)
+Pb d'affichage avec la jauge (étoile sur fréq inférieure à la note alors qu'on est au dessus).
+Reprendre l'affichage d'origine ? (note jouée / note voulue / resserrer ou déserrer ou accordé).
 
 Début de rédaction du wiki propre, screens, bibliographie, schéma branchements...
+
+## Séance 8 : 
+
+Il nous manque une corde, mais sinon affichage très réactif.
+On change l'affichage pour avoir f(jouée), f(réf), action à réaliser (serrer/déserrer la vis).
