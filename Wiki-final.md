@@ -6,7 +6,8 @@
 2. Matériel et choix
 3. Branchements 
 4. Tests et résultats
-5. Bibliographie
+5. Analyse
+6. Bibliographie
 
 ## 1 - Contexte
 
@@ -60,11 +61,18 @@ Nous avons déterminé les fréquences de référence d'une guitare bien accord�
 
 Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel.
 
+(insérer screens des jauges)
+
 L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
 
 (insérer screens de résultat pour chaque cordes)
 
-## 5 - Bibliographie
+## 5 - Analyse
+
+Le bruit ambiant peut jouer sur la précision de l'accordeur, ainsi que la puissance même du son et les distorsions liées à l'action humaine de pincer la corde. Nous pensons donc qu'un accordeur à pince, qui s'accroche au manche de la guitare et évalue les fréquences grâce aux vibrations, est un appareil plus précis que le nôtre. 
+Pour ce qui est de la sensibilité de notre accordeur, il était possible d'augmenter celle du microphone en retirant une résistance et en en ajoutant une autre: nous n'avons pas ressenti la nécessité d'effectuer un tel travail à l'échelle de notre projet, mais c'est une piste d'amélioration possible. 
+
+## 6 - Bibliographie
 
 Explorer fonctionnalités du Teensy, convertir diagrammes en code Arduino: [pjrc.com](https://www.pjrc.com/teensy/gui/)
 
