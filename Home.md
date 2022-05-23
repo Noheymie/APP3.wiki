@@ -127,4 +127,6 @@ Début de rédaction du wiki propre, screens, bibliographie, schéma branchement
 ## Séance 8 : 
 
 Il nous manque une corde, mais sinon affichage très réactif.
-On change l'affichage pour avoir f(jouée), f(réf), action à réaliser (serrer/déserrer la vis).
+On change l'affichage pour avoir f(jouée), f(réf), action à réaliser (serrer/déserrer la vis) -> pb de saut de ligne eheh.
+On choisit une précision à 0,5Hz -> à tester et ajuster si on peut serrer la vis au demi Hz près.
+La bibliographie est clean. 
