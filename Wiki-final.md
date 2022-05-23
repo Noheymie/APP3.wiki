@@ -30,13 +30,13 @@ Nous avons à notre disposition une carte Teensy, ainsi qu'un microphone Sparkfu
 ![TEENSY_32_H_01](https://user-images.githubusercontent.com/101406580/168260201-b5ed1e53-6959-4545-966c-ac5c9b57133a.png)
 _Carte Teensy_
 
+Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur l'IDE Arduino. 
+
 ![sparkfun](https://user-images.githubusercontent.com/101406580/168260010-ce282065-4f39-4640-982a-1f7399d6b5cd.jpg)
 _Microphone Sparkfun Sound Detector_
 
-![Diagrammes-Diag blocs drawio (1)](https://user-images.githubusercontent.com/101406580/168261650-b6517986-8e1c-431b-af6f-36b06cd01b6e.png)
-_Diagramme de blocs_
-
-Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur Arduino. 
+![SoundDetectorSound](https://user-images.githubusercontent.com/77839995/169855895-74582ea8-9852-4197-a4c2-dbab7b57838f.png)
+_Caractérisation de la sortie du Sound Detector_ 
 
 _Choix de la méthode :_
 Nous pensions d'abord passer une transformée de Fourier pour détecter la fréquence fondamentale du son joué, cependant grâce au logiciel cité précédemment nous avons découvert une fonction qui nous permettait directement d'obtenir cette fréquence, avec la probabilité associée. 
@@ -50,6 +50,8 @@ _Mesure avec alimentation 5V pour une fréquence de 440Hz_
 ![mesure_3 2V_440Hz](https://user-images.githubusercontent.com/77839995/168253315-8ed47f41-8868-4f62-909c-fa624d011cdc.png)
 _Mesure avec alimentation 3,2V pour une fréquence de 440Hz_
 
+![Diagrammes-Diag blocs drawio (1)](https://user-images.githubusercontent.com/101406580/168261650-b6517986-8e1c-431b-af6f-36b06cd01b6e.png)
+_Diagramme de blocs_
 
 ## 3 - Branchements
 
