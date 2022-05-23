@@ -32,6 +32,9 @@ _Carte Teensy_
 
 Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur l'IDE Arduino. 
 
+![design tool](https://user-images.githubusercontent.com/101406580/169856560-9783e39a-9153-422c-a9ac-2856b51419c2.JPG)
+
+
 ![sparkfun](https://user-images.githubusercontent.com/101406580/168260010-ce282065-4f39-4640-982a-1f7399d6b5cd.jpg)
 _Microphone Sparkfun Sound Detector_
 
@@ -50,8 +53,9 @@ _Mesure avec alimentation 5V pour une fréquence de 440Hz_
 ![mesure_3 2V_440Hz](https://user-images.githubusercontent.com/77839995/168253315-8ed47f41-8868-4f62-909c-fa624d011cdc.png)
 _Mesure avec alimentation 3,2V pour une fréquence de 440Hz_
 
-![Diagrammes-Diag blocs drawio (1)](https://user-images.githubusercontent.com/101406580/168261650-b6517986-8e1c-431b-af6f-36b06cd01b6e.png)
+![Diagrammes-Diag blocs](https://user-images.githubusercontent.com/101406580/169856439-fbc86c88-f4d2-40b2-a7d1-83edf44ca763.jpg)
 _Diagramme de blocs_
+
 
 ## 3 - Branchements
 
