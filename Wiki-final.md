@@ -32,7 +32,7 @@ _Carte Teensy_
 
 Le logiciel Internet Audio System Design Tool nous a permis d'explorer toutes les fonctions possibles avec la carte Teensy, puis l'ensemble du projet s'est codé sur l'IDE Arduino. 
 
-![design tool](https://user-images.githubusercontent.com/101406580/169856560-9783e39a-9153-422c-a9ac-2856b51419c2.JPG)
+![design 2](https://user-images.githubusercontent.com/101406580/169856941-10268582-e57a-4744-902b-8d09f5627435.JPG)
 `// GUItool: begin automatically generated code
 AudioInputAnalog         adc1;           //xy=426,261 //A2
 AudioAnalyzeNoteFrequency notefreq1;      //xy=686,82
@@ -46,7 +46,7 @@ _Microphone Sparkfun Sound Detector_
 _Caractérisation de la sortie du Sound Detector_ 
 
 _Choix de la méthode :_
-Nous pensions d'abord passer une transformée de Fourier pour détecter la fréquence fondamentale du son joué, cependant grâce au logiciel cité précédemment nous avons découvert une fonction qui nous permettait directement d'obtenir cette fréquence, avec la probabilité associée. 
+Nous pensions d'abord passer une transformée de Fourier pour détecter la fréquence fondamentale du son joué, cependant grâce au logiciel cité précédemment nous avons découvert une fonction qui nous permettait directement d'obtenir cette fréquence, avec la probabilité associée. C'est la fonction montrée sur le logiciel Teensy ci-dessus.
 
 _Caractérisation du signal :_
 Nous savons que la carte Teensy peut capter des signaux entre 0 et 5V, et c'est le type de signaux que le microphone renvoie de sa sortie Audio. Cependant après affichage de cette sortie analogique, nous avons remarqué qu'elle n'était pas centrée et qu'il y avait saturation à 5V pour quelques pics, donc perte d'information. Pour pouvoir régler l'offset à 2,5V et minimiser ces pertes, nous avons diminué l'alimentation du microphone de 5 à 3,2V. Avec ce changement, le composant pouvait toujours fonctionner et notre sortie était mieux réglée. 
