@@ -66,23 +66,18 @@ L'ensemble des tests a été réalisé en deux temps : d'abord avec un générat
 
 ## 5 - Bibliographie
 
-Explorer fonctionnalités du Teensy, convertir diagrammes en code Arduino: [www.pjrc.com](https://www.pjrc.com/teensy/gui/)
+Explorer fonctionnalités du Teensy, convertir diagrammes en code Arduino: [pjrc.com](https://www.pjrc.com/teensy/gui/)
 
-Générateur de fréquences:
+Documentation Teensy: [pjrc.com](https://www.pjrc.com/store/teensy32.html)
+
+Guide de fonctionnement du microphone: [sparkfun.com](https://learn.sparkfun.com/tutorials/sound-detector-hookup-guide?_ga=2.4184944.1756638361.1652431666-5523271.1648198335)
+
+Générateur de fréquences: [szynalski.com](https://www.szynalski.com/tone-generator/)
 
 Création de diagrammes: [diagrams.net](https://app.diagrams.net/)
 
-Schéma branchements
-https://fritzing.org/
+Schéma branchements: [fritzing.org](https://fritzing.org/)
 
-Guide de fonctionnement du microphone
-https://learn.sparkfun.com/tutorials/sound-detector-hookup-guide?_ga=2.4184944.1756638361.1652431666-5523271.1648198335
+Algorithme YIN: [ircam.fr](http://recherche.ircam.fr/equipes/pcm/cheveign/pss/2002_JASA_YIN.pdf)
 
-Documentation Teensy
-https://www.pjrc.com/store/teensy32.html
-
-Algorithme YIN
-http://recherche.ircam.fr/equipes/pcm/cheveign/pss/2002_JASA_YIN.pdf
-
-Fréquences des cordes de guitare
-https://fr.wikipedia.org/wiki/Accordage
+Fréquences des cordes de guitare: [wikipedia.org](https://fr.wikipedia.org/wiki/Accordage)
