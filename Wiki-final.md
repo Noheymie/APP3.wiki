@@ -58,7 +58,7 @@ Nous avons déterminé les fréquences de référence d'une guitare bien accord�
 
 ![fréq guitare](https://user-images.githubusercontent.com/101406580/168255516-9a093785-e421-411b-894e-7a5c7c3f8716.PNG)
 
-Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel.
+Nous nous sommes ensuite penchés sur la réalisation d'une jauge qui permettrait un résultat plus visuel. Le symbole '*' indique la position sur l'axe de la note détectée. L'axe sous cette étoile indique la position des notes de références : 
 
 ![G_E2](https://user-images.githubusercontent.com/77839995/169847744-75e495b6-bbe1-46f8-bdb3-792a80bef0aa.png)
 ![G_A2](https://user-images.githubusercontent.com/77839995/169847718-8c8d17ae-b9ae-4665-9d92-b17986265b24.png)
