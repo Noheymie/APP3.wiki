@@ -96,9 +96,10 @@ L'ensemble des tests a été réalisé en deux temps : d'abord avec un générat
 
 ## 5 - Analyse
 
-Le bruit ambiant peut jouer sur la précision de l'accordeur, ainsi que la puissance même du son et les distorsions liées à l'action humaine de pincer la corde. Nous pensons donc qu'un accordeur à pince, qui s'accroche au manche de la guitare et évalue les fréquences grâce aux vibrations, est un appareil plus précis que le nôtre. 
+Le bruit ambiant peut jouer sur la précision de l'accordeur, ainsi que la puissance même du son et les distorsions liées à l'action humaine de pincer la corde. Nous pensons donc qu'un accordeur à pince, qui s'accroche au manche de la guitare et évalue les fréquences grâce aux vibrations, est un appareil plus précis que le nôtre. C'est notamment ce que nous avons pu observer lorsque l'on a utilisé les deux accordeurs en simultané, pour la corde la plus fine : elle a tendance à faire vibrer ses voisines, ce qui la rendait difficile à détecter par notre projet, alors que l'accordeur à pince captait bien que c'était la corde principale qui vibrait. Pour déjouer cela nous devons bloquer les autres cordes autour avant de la jouer près de notre microphone, cela ajoute une limite d'utilisation.  
+
 Pour ce qui est de la sensibilité de notre accordeur, il était possible d'augmenter celle du microphone en retirant une résistance et en en ajoutant une autre: nous n'avons pas ressenti la nécessité d'effectuer un tel travail à l'échelle de notre projet, mais c'est une piste d'amélioration possible. 
-Enfin il serait intéressant de tester notre accordeur avec un autre instrument. Cela nécessiterait de changer la quantité et les valeurs des fréquences de référence: on pourrait imaginer un système qui propose différents instruments et selon le choix sélectionne les fréquences adaptées.
+Enfin il serait intéressant de tester notre accordeur avec un autre instrument, ce qui nécessiterait de changer la quantité et les valeurs des fréquences de référence. On pourrait imaginer un système qui propose différents instruments et selon le choix sélectionne les fréquences adaptées.
 
 ## 6 - Bibliographie
 
