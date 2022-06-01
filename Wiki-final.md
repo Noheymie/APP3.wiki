@@ -90,7 +90,7 @@ _Résultats pour chaque cordes_
 
 L'ensemble des tests a été réalisé en deux temps : d'abord avec un générateur de fréquence pur sur Internet, puis ensuite avec une véritable guitare. La sensibilité était un point clé de ce projet car le son produit par une guitare est parfois faible et sujet à distorsions, nous avons donc alterné les différents types de tests pour pouvoir rectifier notre projet dès que possible.
 
-On remarque que ce type d'affichage (sur le moniteur série Arduino) reste peu précis dans certaines situations car on peut observer un petit décalage entre la fréquence calculée et les notes de références. En effet, lors de nos calculs pour déterminer la positions des notes sur l'axe, nous avons du faire des approximations dû au fait que l'on ne peut afficher qu'un nombre limité de tiret sur une largeur d'écran. Cependant, en effectuant les tests avec un accordeur à pince en simultané, nous avons observé des résultats tout à fait cohérents avec ce dernier. (preuves ?)
+On remarque que ce type d'affichage (sur le moniteur série Arduino) reste peu précis dans certaines situations car on peut observer un petit décalage entre la fréquence calculée et les notes de références. En effet, lors de nos calculs pour déterminer la positions des notes sur l'axe, nous avons du faire des approximations dû au fait que l'on ne peut afficher qu'un nombre limité de tiret sur une largeur d'écran. Cependant, en effectuant les tests avec un accordeur à pince en simultané, nous avons observé des résultats tout à fait cohérents avec ce dernier. Nous avons donc réalisé et validé les mesures ci-dessous à chaque fois que l'accordeur à pince considérait la corde accordée: 
 
 (insérer screens de résultat pour chaque cordes)
 
