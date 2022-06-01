@@ -80,11 +80,6 @@ Le schéma ci-dessous montre la démarche que nous avons eu pour créer notre ax
 _Calculs afin de réaliser la jauge de la guitare_
 
 ![G_E2](https://user-images.githubusercontent.com/77839995/169847744-75e495b6-bbe1-46f8-bdb3-792a80bef0aa.png)
-![G_A2](https://user-images.githubusercontent.com/77839995/169847718-8c8d17ae-b9ae-4665-9d92-b17986265b24.png)
-![G_D3](https://user-images.githubusercontent.com/77839995/169847778-9316818c-1302-43a5-a0f9-58cc557e2d99.png)
-![G_G3](https://user-images.githubusercontent.com/77839995/169847825-d334f041-f390-4de2-817c-550dc284afb8.png)
-![G_B3](https://user-images.githubusercontent.com/77839995/169847762-d505564e-aad1-42d6-9e99-479781ed8bea.png)
-![G_E4](https://user-images.githubusercontent.com/77839995/169847798-b32ff656-91fe-4e5d-8d15-dcb0b7a9328e.png)
 
 _Résultats pour chaque cordes_
 
@@ -92,7 +87,18 @@ L'ensemble des tests a été réalisé en deux temps : d'abord avec un générat
 
 On remarque que ce type d'affichage (sur le moniteur série Arduino) reste peu précis dans certaines situations car on peut observer un petit décalage entre la fréquence calculée et les notes de références. En effet, lors de nos calculs pour déterminer la positions des notes sur l'axe, nous avons du faire des approximations dû au fait que l'on ne peut afficher qu'un nombre limité de tiret sur une largeur d'écran. Cependant, en effectuant les tests avec un accordeur à pince en simultané, nous avons observé des résultats tout à fait cohérents avec ce dernier. Nous avons donc réalisé et validé les mesures ci-dessous à chaque fois que l'accordeur à pince considérait la corde accordée: 
 
-(insérer screens de résultat pour chaque cordes)
+![Corde1_E2_test](https://user-images.githubusercontent.com/77839995/171366981-8a1486d1-bd15-4e0e-a085-76f5b531700f.png)
+
+![Corde2_A2_test](https://user-images.githubusercontent.com/77839995/171367008-290ff751-43da-4f0f-ad6f-b719ad6bd88a.png)
+
+![Corde3_D3_test](https://user-images.githubusercontent.com/77839995/171367034-ce0e3bf8-b247-4e79-a078-a444d11e9698.png)
+
+![Corde4_G3_test](https://user-images.githubusercontent.com/77839995/171367065-18c7b969-f23e-4709-acc9-7f8eee03ad4d.png)
+
+![Corde5_B3_test](https://user-images.githubusercontent.com/77839995/171367070-036b5b4a-1853-4647-a496-9bc405c01368.png)
+
+![Corde6_E4_test](https://user-images.githubusercontent.com/77839995/171367181-948b52fe-2905-4c9d-8d91-b0da15a7e1f4.png)
+
 
 ## 5 - Analyse
 
